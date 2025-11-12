@@ -1,6 +1,6 @@
 # Hotmail Valid Number Checker
 
-![image](https://raw.githubusercontent.com/alexrony21/Hotmail-Valid-Number-Checker/refs/heads/main/Hotmail_Number_Validator.png)
+![image](https://raw.githubusercontent.com/thepythoncode97/Hotmail-Valid-Number-Checker/refs/heads/main/Hotmail_Number_Validator.png)
 
 ## Features
 
